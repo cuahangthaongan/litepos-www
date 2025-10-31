@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.litepos.io.vn/sitemap.xml
